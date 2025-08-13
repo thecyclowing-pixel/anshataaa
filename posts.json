@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "zero-downtime-cloud-migrations",
+    "title": "Zero\u2011Downtime Cloud Migrations",
+    "date": "2025-08-10",
+    "excerpt": "Practical steps to migrate safely to the cloud without interrupting your business."
+  },
+  {
+    "slug": "hardening-your-endpoints",
+    "title": "Hardening Your Endpoints in 2025",
+    "date": "2025-08-03",
+    "excerpt": "Modern baseline controls to reduce attack surface across devices and identities."
+  },
+  {
+    "slug": "observability-for-it-teams",
+    "title": "Observability for Lean IT Teams",
+    "date": "2025-07-22",
+    "excerpt": "How to build dashboards and alerts that actually help you react faster."
+  }
+]
